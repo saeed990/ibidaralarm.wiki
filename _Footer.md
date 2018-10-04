@@ -1,1 +1,1 @@
-www.ibidar.com
+http://ibidar.com
